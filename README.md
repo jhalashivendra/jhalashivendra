@@ -1,18 +1,16 @@
 # Shivendra Jhala
 
-I work on hardware verification at NVIDIA and studied aerospace engineering at IIT Bombay. In my own projects, I like finding new ways to use the hardware already on my desk.
+I work on hardware verification at NVIDIA and studied aerospace engineering at IIT Bombay.
 
-## Two experiments in Swift
+## A few things I’ve built
 
 <p>
   <a href="https://github.com/jhalashivendra/tabletype"><img src="https://raw.githubusercontent.com/jhalashivendra/tabletype/main/Resources/Preview.png" width="46%" alt="TableType’s practice keyboard with the F and J keys highlighted"></a>
   <a href="https://github.com/jhalashivendra/harmonium"><img src="https://raw.githubusercontent.com/jhalashivendra/harmonium/main/docs/chord.png" width="50%" alt="Harmonium playing a three-note chord with the bellows full"></a>
 </p>
 
-**[TableType](https://github.com/jhalashivendra/tabletype)** uses Apple Vision to track your fingers as you tap a bare desk. It learns your reach from one short phrase, then suggests words from the last two seconds of motion. It also has a [gesture trackpad](https://github.com/jhalashivendra/tabletype/blob/main/Trackpad.md).
+**[TableType](https://github.com/jhalashivendra/tabletype)** uses your computer’s camera to track your fingers as you tap on a bare desk. Type a short phrase to show it how you move, and it starts suggesting words. You can also [use your desk as a trackpad](https://github.com/jhalashivendra/tabletype/blob/main/Trackpad.md).
 
-**[Harmonium](https://github.com/jhalashivendra/harmonium)** turns the lid of a supported MacBook into the bellows of a musical instrument. A small change in the lid angle supplies air to synthesized reeds. Hold a chord and the sound fades faster than it does with a single note.
+**[Harmonium](https://github.com/jhalashivendra/harmonium)** lets you play music with your keyboard. On supported MacBooks, gently moving the lid pumps the bellows. Hold a chord and listen to it fade as the air runs out.
 
-## Working across time zones
-
-**[Relay](https://github.com/jhalashivendra/relay-social)** is an Android app for teams in different cities. You can check both people’s local times before scheduling a message. I built it with Kotlin and Jetpack Compose. [Explore the screens](https://github.com/jhalashivendra/relay-social/blob/main/docs/SCREENS.md) or try the offline demo with sample conversations.
+**[Relay](https://github.com/jhalashivendra/relay-social)** helps teammates in different time zones share updates. Before you send a message, you can see what time it is for the other person and schedule it for their morning. [See how it works](https://github.com/jhalashivendra/relay-social/blob/main/docs/SCREENS.md).
